@@ -1,0 +1,6 @@
+node_modules/
+RAINLOCK.html
+tests/*.jpg
+*.log
+.env*
+.DS_Store
