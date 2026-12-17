@@ -1,8 +1,10 @@
 # RAINLOCK
 
-[**Play RAINLOCK**](https://davidpu4.github.io/rainlock/) · [Download the offline build](https://github.com/DavidPu4/rainlock/raw/refs/heads/main/docs/index.html)
+[**Play RAINLOCK**](https://davidpu4.github.io/rainlock/) · [Watch the 64-second demo](https://davidpu4.github.io/rainlock/demo/) · [Download the offline build](https://github.com/DavidPu4/rainlock/raw/refs/heads/main/docs/index.html)
 
 A single-player, first-person survival game set in a rain-soaked Lower East Side. Recover a medical sample and hold the evacuation zone against the infected, or face the Warden in a standalone boss fight.
+
+[![The Warden battle in RAINLOCK](docs/demo/poster.jpg)](https://davidpu4.github.io/rainlock/demo/)
 
 ## Play
 
